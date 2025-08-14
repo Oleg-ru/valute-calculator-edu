@@ -1,0 +1,83 @@
+body {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25' viewBox='0 0 1920 1080'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23f5f7fa'/%3E%3Cstop offset='100%25' stop-color='%23c3cfe2'/%3E%3C/linearGradient%3E%3Cpath id='wave' d='M0 100 L50 80 L100 120 L150 60 L200 90 L250 40 L300 110 L350 70 L400 100' fill='none' stroke='%233273dc' stroke-opacity='0.2' stroke-width='2'/%3E%3C/defs%3E%3Crect width='100%25' height='100%25' fill='url(%23bg)'/%3E%3Ccircle cx='10%25' cy='20%25' r='150' fill='%236496ff' opacity='0.1'/%3E%3Ccircle cx='90%25' cy='80%25' r='200' fill='%233273dc' opacity='0.1'/%3E%3Cuse href='%23wave' x='100' y='300' transform='scale(2)'/%3E%3Cuse href='%23wave' x='500' y='500' transform='scale(1.5) rotate(10)'/%3E%3Cuse href='%23wave' x='1200' y='200' transform='scale(3) rotate(-5)'/%3E%3Cpath d='M600 200 L650 250 L600 300 M650 250 L700 250' fill='none' stroke='%233273dc' stroke-opacity='0.3' stroke-width='2'/%3E%3Cpath d='M800 500 L850 550 L800 600 M850 550 L900 550' fill='none' stroke='%233273dc' stroke-opacity='0.3' stroke-width='2'/%3E%3Ctext x='200' y='100' transform='rotate(-15)' font-family='Arial' font-size='24' fill='%233273dc' opacity='0.1'%3E$ € £ ¥ ₽%3C/text%3E%3C/svg%3E");
+    background-size: cover;
+    background-attachment: fixed;
+    box-sizing: border-box;
+}
+
+.main-container {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25' viewBox='0 0 1200 800'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ffffff'/%3E%3Cstop offset='100%25' stop-color='%23f1f8fe'/%3E%3C/linearGradient%3E%3Csymbol id='c' viewBox='0 0 20 20'%3E%3Cpath d='M10 0 L20 10 L10 20 L0 10 Z' fill='%23007bff' opacity='0.03'/%3E%3C/symbol%3E%3C/defs%3E%3Crect width='100%25' height='100%25' fill='url(%23a)'/%3E%3Cuse href='%23c' x='50' y='30' width='80' height='80'/%3E%3Cuse href='%23c' x='300' y='150' width='100' height='100'/%3E%3Ctext x='70%25' y='40%25' font-family='Arial' font-size='30' fill='%23007bff' opacity='0.08'%3E⇄%3C/text%3E%3C/svg%3E");
+    background-attachment: fixed;
+    background-size: cover;
+    border: 2px solid black;
+    border-radius: 0.5rem;
+    box-shadow: 2px 5px 2px rgba(0, 0, 0, 0.66);
+    padding: 1rem;
+    width: 60vh;
+    margin: 10rem auto;
+    display: grid;
+    align-items: start;
+    grid-template-columns:  1fr auto 1fr;
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-areas:
+            "select-from swap-btn select-to"
+            "select-from swap-btn select-to"
+            "input-sum-valute swap-btn output-p"
+            "convert-btn convert-btn convert-btn";
+}
+
+.select-from {
+    grid-area: select-from;
+    height: 70%;
+}
+
+
+.input-sum-valute {
+    grid-area: input-sum-valute;
+    padding-left: 0.2rem;
+}
+
+.swap-btn {
+    margin: 0 1rem;
+    border: 1px solid black;
+    grid-area: swap-btn;
+    padding: 1rem;
+    justify-self: center;
+    justify-content: center;
+    gap: 1rem 1rem;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    background-color: rgba(173, 206, 230, 0.42);
+}
+
+.select-to {
+    grid-area: select-to;
+    height: 70%;
+
+}
+
+.output-p {
+    border: 1px solid black;
+    border-radius: 0.2rem;
+    min-height: 0;
+    margin: 0;
+    padding-left: 0.5rem;
+    background-color: white;
+    grid-area: output-p;
+}
+
+.convert-btn {
+    margin-top: 0.2rem;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 2px 5px 4px darkgray;
+    grid-area: convert-btn;
+    background-color: rgba(100, 150, 255, 0.1);
+    transition: background-color 0.1s ease-in-out, transform 0.3s ease;
+    cursor: pointer;
+}
+
+.convert-btn:hover {
+    background-color: #c3cfe2;
+    transform: translateY(1px);
+}
